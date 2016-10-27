@@ -3,8 +3,8 @@ Veel net opstartende bedrijven willen een goedkoop, makkelijk en overzichtelijke
 Hierbij komen ook de volgende problemen:  
 --Gelimiteerde dataopslag.  
 --Beperkingen in artikelaantallen.  
---Geen makkelijke bedieningen ten opzichte van een ECR-kassa (efficient consumer response).
---Geen efficiëntie in vooraadbeheer, kassabeheer en pin koppelingen.
+--Geen makkelijke bedieningen ten opzichte van een ECR-kassa (efficient consumer response).  
+--Geen efficiëntie in vooraadbeheer, kassabeheer en pin koppelingen.  
 
 
 Eventueel verdere planning:  
