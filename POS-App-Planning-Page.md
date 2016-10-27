@@ -7,7 +7,7 @@ Hierbij komen ook de volgende problemen:
 --Geen efficiëntie in vooraadbeheer, kassabeheer en pin koppelingen.  
 
 
-Eventueel verdere planning:  
+Eventueel verdere oplossingen:  
 --Facturering  
 --Offertes  
 --Orders  
