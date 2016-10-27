@@ -7,6 +7,5 @@
 **Build a roadmap. How will you achieve those goals?  **
 
 
-Al dit word uitgelegd in de bijgevoegde link download.  
+Al dit word uitgelegd in de bijgevoegde link [Roadmap](https://learning.ap.be/pluginfile.php/24085/assignsubmission_file/submission_files/4163/POS%20Systeem%20TST.pdf?forcedownload=1).  
 
-[Roadmap](https://learning.ap.be/pluginfile.php/24085/assignsubmission_file/submission_files/4163/POS%20Systeem%20TST.pdf?forcedownload=1)
